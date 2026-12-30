@@ -1,0 +1,1 @@
+const e={VITE_API:"https://heart-book-reveal.higgsfield.app"},n=e,o=(n?.VITE_API).replace(/\/$/,"");function a(s){const t=o?new URL(o):window.location;return`${t.protocol==="https:"?"wss":"ws"}://${t.host}${s}`}export{o as A,a as s};
